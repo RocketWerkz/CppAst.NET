@@ -8,7 +8,7 @@
     <PackageTags>parser;c++;ast;syntax</PackageTags>
     <PackageReadmeFile>readme.md</PackageReadmeFile>
     <PackageIcon>logo.png</PackageIcon>
-    <PackageProjectUrl>https://github.com/RocketWerkz/CppAst</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/RocketWerkz/CppAst.NET</PackageProjectUrl>
     <PackageLicenseExpression>BSD-2-Clause</PackageLicenseExpression>
     <RepositoryType>git</RepositoryType>
     <RepositoryUrl>https://github.com/RocketWerkz/CppAst</RepositoryUrl>
